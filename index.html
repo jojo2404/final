@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3f97">
+<title>DEM Signature Studio · Editable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="shell">
+  <div class="topbar">
+    <div class="brandtitle"><strong>DEM Signature Studio</strong><span>Versione compatta desktop + personalizzazione completa</span></div>
+    <div class="status" id="hostingStatus">Controllo hosting…</div>
+  </div>
+
+  <section class="hero">
+    <div class="card intro">
+      <div class="eyebrow">DEM SUPERMERCATI · OUTLOOK</div>
+      <h1>Più compatta su PC.<br>Stessa presenza.</h1>
+      <p>Ho mantenuto il lato logo + mascotte approvato e reso la parte testuale realmente modificabile. La dimensione desktop predefinita è ora <strong>740 px</strong>, quindi non invade la mail su monitor grandi, mentre da telefono resta fluida.</p>
+      <div class="pills"><span class="pill">Desktop 740 px</span><span class="pill">Mobile fluida</span><span class="pill">Testi modificabili</span><span class="pill">Link cliccabili</span></div>
+    </div>
+    <div class="card preview-card">
+      <div class="preview-head"><h2>Anteprima live</h2><span class="status ok">Editable</span></div>
+      <div class="preview-stage"><div class="signature-preview" id="signaturePreview"></div></div>
+    </div>
+  </section>
+
+  <section class="workspace">
+    <div class="card panel">
+      <h3>Personalizza tutto</h3>
+      <p class="panel-sub">Modifica i campi: l'anteprima si aggiorna subito e i link copiati in Outlook saranno quelli impostati qui.</p>
+      <div class="form-grid">
+        <label><span>Nome e cognome</span><input id="name" value="Joel Ciani"></label>
+        <label><span>Ufficio / ruolo</span><input id="role" value="Ufficio Amministrazione"></label>
+        <label><span>Etichetta azienda</span><input id="brandLabel" value="DEM SUPERMERCATI"></label>
+        <label><span>Slogan</span><input id="slogan" value="Ogni giorno il meglio."></label>
+
+        <label><span>Testo sito</span><input id="websiteText" value="www.dem.it"></label>
+        <label><span>Link sito</span><input id="websiteUrl" value="https://www.dem.it/"></label>
+
+        <label><span>Testo LinkedIn</span><input id="linkedinText" value="/dem-supermercati"></label>
+        <label><span>Link LinkedIn</span><input id="linkedinUrl" value="https://www.linkedin.com/company/dem-supermercati/"></label>
+
+        <label><span>Indirizzo visualizzato</span><input id="locationText" value="Via Trento, 50 · 00198 Roma RM"></label>
+        <label><span>Link posizione / Maps</span><input id="locationUrl" value="https://www.google.com/maps/search/?api=1&query=Via+Trento+50+00198+Roma+RM"></label>
+
+        <label><span>Telefono</span><input id="phoneText" value="06 1234567"></label>
+        <label><span>Email</span><input id="emailText" value="amministrazione@dem.it"></label>
+
+        <label class="full"><span>Dimensione desktop</span>
+          <select id="desktopSize">
+            <option value="680">Compatta · 680 px</option>
+            <option value="740" selected>Standard · 740 px</option>
+            <option value="800">Grande · 800 px</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="copyAnimated" type="button">Copia firma personalizzata</button>
+        <button class="btn secondary" id="copyStatic" type="button">Fallback statico</button>
+        <button class="btn secondary" id="selectSignature" type="button">Seleziona firma</button>
+        <button class="btn secondary" id="downloadHtml" type="button">Scarica HTML</button>
+      </div>
+      <div class="note"><strong>Logo:</strong> ha solo la brillantezza. <strong>Mascotte:</strong> resta esattamente quella approvata nel lato sinistro.</div>
+    </div>
+
+    <div class="card panel">
+      <h3>Cosa cambia rispetto a prima</h3>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><strong>PC più equilibrato</strong><p>La firma non parte più da 980 px: il default è 740 px.</p></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Mobile invariata nel comportamento</strong><p>La larghezza è fluida fino al limite desktop selezionato.</p></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Dati modificabili</strong><p>Nome, ruolo, slogan, sito, LinkedIn, posizione, telefono ed email.</p></div></div>
+        <div class="step"><div class="num">4</div><div><strong>Link veri</strong><p>I dati copiati in Outlook restano cliccabili.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <div class="footer">DEM Signature · responsive editable edition</div>
+</main>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
